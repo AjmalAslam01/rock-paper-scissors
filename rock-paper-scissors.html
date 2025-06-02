@@ -7,6 +7,7 @@
 </head>
 <body>
     <script>
+
         function getComputerChoice(){
             let chance = Math.floor(Math.random() * 3)
 
@@ -20,6 +21,21 @@
                 return console.log("Scissor");
             }
         }
+
+        function getHumanChoice(userInput){
+            if (userInput === "rock"){
+                return "rock";
+            }
+            else if (userInput === "paper"){
+                return "paper";
+            }
+            else if (userInput === "scissor"){
+                return "scissor";
+            }
+        }
+
+        getHumanChoice(prompt("Enter rock, paper or scissor: "));
+        
 
     </script>
 </body>
