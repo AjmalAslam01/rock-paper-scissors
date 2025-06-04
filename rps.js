@@ -7,7 +7,21 @@ function getComputerChoice(x){
         return "paper";
     }
     else{
-        return "scissor"
+        return "scissor";
     }
 }
 
+function getHumanChoice(y){
+    if(y === "rock"){
+        return "rock";
+        console.log(getHumanChoice())
+    }
+    else if (y === "paper"){
+        return "paper";
+    }
+    else if (y === "scissor"){
+        return "scissor";
+    }
+}
+
+getHumanChoice(prompt("Input rock, paper, or scissor: "))
