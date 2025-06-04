@@ -14,7 +14,6 @@ function getComputerChoice(x){
 function getHumanChoice(y){
     if(y === "rock"){
         return "rock";
-        console.log(getHumanChoice())
     }
     else if (y === "paper"){
         return "paper";
