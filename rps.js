@@ -24,3 +24,6 @@ function getHumanChoice(y){
 }
 
 getHumanChoice(prompt("Input rock, paper, or scissor: "))
+
+const humanScore = 0;
+const computerScore = 0;
