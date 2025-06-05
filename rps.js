@@ -28,18 +28,37 @@ const playRound = (humanChoice, computerChoice) => {
 
 function playGame(){
     for(let round = 1; round <= 5; round++){
-        const humanSelection = getHumanChoice();
-        const computerSelection = getComputerChoice();
-        playRound(humanSelection, computerSelection);
+        playRound(getHumanChoice(), getComputerChoice());
     }
 
-    if (humanScore > computerScore) {
-        console.log(`You Won! Score: ${humanScore}:${computerScore}`);
-    } else if (humanScore < computerScore) {
-        console.log(`You Lose! Score: ${humanScore}:${computerScore}`);
-    } else {
-        console.log(`It's a tie. Score: ${humanScore}:${computerScore}`);
+    if(humanScore > computerScore){
+        console.log(`You win! Your score is ${humanScore}:${computerScore}`);
+        return playAgain();
+    }
+    else if(humanScore < computerScore){
+        console.log(`You lose! Your score is ${humanScore}:${computerScore}`);
+        return playAgain();
+    }
+    else{
+        console.log(`It's a tie! Your score is ${humanScore}:${computerScore}`);
+        return playAgain();
     }
 }
+
+const playAgain = () => {
+    let decide = prompt('Do you want to play again? type "Yes" or "No"');
+    decide = decide.toUpperCase();
+    humanScore = 0;
+    computerScore = 0;
+    
+    switch (decide){
+        case "YES":
+            return playGame();
+            break;
+        case "NO":
+            return console.log("Thank you for playing!");
+            break;
+    }     
+};
 
 playGame();
