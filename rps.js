@@ -1,19 +1,9 @@
-function getComputerChoice(){
-    x = Math.floor(Math.random() * 3)
-    if(x === 0){
-        return "rock";
-    }
-    else if(x === 1){
-        return "paper";
-    }
-    else{
-        return "scissors";
-    }
-}
+const getComputerChoice = () => {
+            x = Math.floor(Math.random() * 3);
+            return (x === 0) ? "ROCK" : (x === 1) ? "PAPER" : "SCISSORS";
+        };
 
-function getHumanChoice(){
-    return prompt("Rock, paper, or scissors?");
-}
+const getHumanChoice = () => prompt("Choose Rock, Paper or Scissors: ");
 
 let humanScore = 0;
 let computerScore = 0;
